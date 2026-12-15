@@ -107,6 +107,7 @@ public interface BndEclipseConstants {
 	public static final String PROP_SPLASH = "splash"; //$NON-NLS-1$
 	public static final String PROP_ECLIPSE_IGNORE_APP = "eclipse.ignoreApp";//$NON-NLS-1$
 	public static final String PROP_ECLIPSE_INITIALIZE = "eclipse.initialize";//$NON-NLS-1$
+	public static final String PROP_ECLIPSE_START_TIME = "eclipse.startTime";//$NON-NLS-1$
 	public static final String PROP_LAUNCHER_ARGUMENTS = "launcher.arguments";//$NON-NLS-1$
 	public static final String PROP_LAUNCH_STORAGE_DIR = "launch.storage.dir";//$NON-NLS-1$
 	public static final String PROP_LAUNCHER_LIBRARY = "launcher.library";//$NON-NLS-1$

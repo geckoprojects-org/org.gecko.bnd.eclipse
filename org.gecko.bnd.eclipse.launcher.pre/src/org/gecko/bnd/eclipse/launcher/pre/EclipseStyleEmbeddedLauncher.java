@@ -97,6 +97,10 @@ public class EclipseStyleEmbeddedLauncher {
 		if(props.initialize) {
 			System.setProperty(PROP_ECLIPSE_INITIALIZE , Boolean.TRUE.toString());	
 		}
+
+		if (System.getProperty(PROP_ECLIPSE_START_TIME) == null) {
+			System.setProperty(PROP_ECLIPSE_START_TIME, Long.toString(System.currentTimeMillis()));
+		}
 		
 		args = props.passThrough.toArray(new String[0]);
 		
